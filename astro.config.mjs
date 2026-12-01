@@ -14,6 +14,10 @@ export default defineConfig({
 							client: {
 								build: {
 									rollupOptions: {
+										output: {
+											// Nais blokkerer URL-er som inneholder /internal på ansatt-domenene.
+											chunkFileNames: "_astro/chunk-[name].[hash].js",
+										},
 										external: [
 											"react",
 											"react/jsx-runtime",
