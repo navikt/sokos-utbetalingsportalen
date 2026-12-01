@@ -46,6 +46,7 @@ spec:
           - id: "bd7e171d-c029-4062-bbc1-a340f377d0f9" # 0000-CA-SOKOS-MF-Fastedata-Nasjonalt-READ
           - id: "3d96c8b8-4108-42d6-81ad-e358ce8a3a77" # 0000-CA-SOKOS-MF-YTELSESRAPPORTERING-PERSON-ADMIN
           - id: "adb2804b-c04a-45d4-ac69-e2abda94ce3b" # 0000-CA-SOKOS-SKATTEKORT-READ
+          - id: "5528b7f1-63f4-4d40-bf07-b8b9364017e4" # 0000-CA-SOKOS-MF-SKE-KRAV-AVSTEMMING-DATA-READ
         extra:
           - NAVident
     sidecar:
