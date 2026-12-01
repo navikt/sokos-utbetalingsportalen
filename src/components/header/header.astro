@@ -4,11 +4,21 @@ import navLogo from "../../../public/images/nav-icon-hvit.webp";
 import AppSwitcherHeader from "./AppSwitcherHeader";
 import AppSwitcherHeaderSkeleton from "./AppSwitcherHeaderSkeleton";
 import styles from "./header.module.css";
+import { getDecemberQuote } from "../../seasonal/christmas/getDecemberQuote";
+import { isDecember } from "../../seasonal/christmas/isDecember";
 
 const userData = Astro.locals.userData;
+const now = new Date();
+const christmasHeader = isDecember(now);
+const dailyQuote = getDecemberQuote(now);
 ---
 
-<div class={styles["header"]}>
+<div
+  class:list={[
+    styles["header"],
+    christmasHeader && styles["header--christmas"],
+  ]}
+>
   <InternalHeader>
     <img
       src={navLogo.src}
@@ -18,8 +28,26 @@ const userData = Astro.locals.userData;
       height="48"
       loading="eager"
     />
-    <InternalHeader.Title href="/">Utbetalingsportalen </InternalHeader.Title>
-    <Spacer />
+    <InternalHeader.Title href="/" aria-label="Utbetalingsportalen">
+      {christmasHeader ? (
+        <img
+          src="/images/julelogo.png"
+          alt="Utbetalingsportalen"
+          width="286"
+          height="48"
+          class={styles["header__christmasLogo"]}
+        />
+      ) : (
+        "Utbetalingsportalen"
+      )}
+    </InternalHeader.Title>
+    {dailyQuote ? (
+      <p class={styles["header__quote"]} title={dailyQuote}>
+        <q>{dailyQuote}</q>
+      </p>
+    ) : (
+      <Spacer />
+    )}
     <AppSwitcherHeader
       server:defer
       adGroups={userData.groups}
