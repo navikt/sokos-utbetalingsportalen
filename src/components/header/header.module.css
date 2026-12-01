@@ -7,6 +7,24 @@
 	width: 100%;
 }
 
+.header--christmas::after {
+	position: absolute;
+	top: calc(100% - 2px);
+	right: 0;
+	left: 3rem;
+	height: var(--ax-space-28);
+	background-image: url("/images/julelys.svg");
+	background-repeat: repeat-x;
+	background-size: auto var(--ax-space-28);
+	content: "";
+	pointer-events: none;
+	transition: left 0.4s ease-in-out;
+}
+
+:global(body.sidebar-open) .header--christmas::after {
+	left: 17.5rem;
+}
+
 :global(.aksel-dropdown__item:active) {
 	background-color: var(--ax-bg-meta-purple-moderate-pressedA);
 }
@@ -18,4 +36,40 @@
 	padding: 0.45rem 0.25rem;
 	object-fit: contain;
 	display: block;
+}
+
+.header__christmasLogo {
+	display: block;
+	width: 14.875rem;
+	max-width: 100%;
+	height: auto;
+	object-fit: contain;
+}
+
+.header__quote {
+	flex: 1;
+	min-width: 0;
+	margin: 0 var(--ax-space-16);
+	text-align: center;
+}
+
+.header__quote q {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	display: block;
+	width: max-content;
+	max-width: 40%;
+	overflow: hidden;
+	font-style: italic;
+	letter-spacing: 0.02em;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	transform: translate(-50%, -50%);
+}
+
+@media (width <= 1200px) {
+	.header__quote q {
+		display: none;
+	}
 }
