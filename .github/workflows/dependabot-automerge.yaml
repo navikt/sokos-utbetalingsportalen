@@ -14,7 +14,7 @@ jobs:
       contents: read
       pull-requests: write
     name: Dependabot Auto-merge
-    uses: navikt/beregningsplattform-gha-workflows/.github/workflows/dependabot-automerge.yaml@f76a78f10742990ced901927ed5113f6a0803961 # ratchet:navikt/beregningsplattform-gha-workflows/.github/workflows/dependabot-automerge.yaml@v1.1.4
+    uses: navikt/beregningsplattform-gha-workflows/.github/workflows/dependabot-automerge.yaml@c7da1ffc9287213e024b493cebf9480bcd540b63 # ratchet:navikt/beregningsplattform-gha-workflows/.github/workflows/dependabot-automerge.yaml@v1.1.5
     with:
       ignored-dependencies: >-
         @navikt/aksel-icons,
