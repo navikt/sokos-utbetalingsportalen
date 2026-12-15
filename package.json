@@ -21,7 +21,7 @@
 	},
 	"dependencies": {
 		"@astrojs/check": "0.9.12",
-		"@astrojs/node": "11.1.14",
+		"@astrojs/node": "11.1.15",
 		"@astrojs/react": "7.1.9",
 		"@nais/apm": "0.7.5",
 		"@navikt/aksel-icons": "8.23.2",
@@ -29,7 +29,7 @@
 		"@navikt/oasis": "4.2.3",
 		"@opentelemetry/api": "1.10.0",
 		"@prometheus-io/client": "0.16.1",
-		"astro": "7.4.13",
+		"astro": "7.4.14",
 		"pino": "10.4.0",
 		"pino-socket": "8.0.0",
 		"react": "19.3.1",
