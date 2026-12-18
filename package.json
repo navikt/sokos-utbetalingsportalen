@@ -45,7 +45,7 @@
 		"@types/react-dom": "19.3.0",
 		"concurrently": "10.1.0",
 		"dotenv-cli": "11.1.0",
-		"hono": "4.13.23",
+		"hono": "5.0.1",
 		"husky": "9.1.7",
 		"lint-staged": "17.7.0",
 		"prettier": "3.10.2",
