@@ -10,8 +10,8 @@ updates:
     registries: "*"
     schedule:
       interval: "weekly"
-      day: "tuesday"
-      time: "09:00"
+      day: "monday"
+      time: "06:00"
       timezone: "Europe/Oslo"
     open-pull-requests-limit: 20
     cooldown:
@@ -44,13 +44,13 @@ updates:
           - "@navikt/ds-*"
           - "astro"
           - "@astrojs/*"
-          
+
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
       interval: "weekly"
-      day: "tuesday"
-      time: "09:00"
+      day: "monday"
+      time: "06:00"
       timezone: "Europe/Oslo"
     groups:
       github:
