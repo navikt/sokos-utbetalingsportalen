@@ -41,7 +41,7 @@
 		"@hono/node-server": "2.1.11",
 		"@navikt/aksel-stylelint": "8.24.0",
 		"@types/node": "26.6.11",
-		"@types/react": "19.3.3",
+		"@types/react": "19.3.4",
 		"@types/react-dom": "19.3.0",
 		"concurrently": "10.1.0",
 		"dotenv-cli": "11.1.0",
