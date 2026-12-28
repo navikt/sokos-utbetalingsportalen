@@ -22,7 +22,7 @@ jobs:
     permissions:
       contents: read
     name: Build & test application
-    uses: navikt/beregningsplattform-gha-workflows/.github/workflows/node-build-pr.yaml@c3f916953a5aa9817421ad91c1d6ce8f075c127e # ratchet:navikt/beregningsplattform-gha-workflows/.github/workflows/node-build-pr.yaml@v1.1.6
+    uses: navikt/beregningsplattform-gha-workflows/.github/workflows/node-build-pr.yaml@74c378d5e7084080a08d28c2e021892998f290ab # ratchet:navikt/beregningsplattform-gha-workflows/.github/workflows/node-build-pr.yaml@v1.3.0
     with:
       has-vitest: true
     secrets: inherit
