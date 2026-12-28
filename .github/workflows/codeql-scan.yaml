@@ -14,7 +14,7 @@ jobs:
       contents: read
       security-events: write
     name: CodeQL Scan
-    uses: navikt/beregningsplattform-gha-workflows/.github/workflows/codeql-scan.yaml@c3f916953a5aa9817421ad91c1d6ce8f075c127e # ratchet:navikt/beregningsplattform-gha-workflows/.github/workflows/codeql-scan.yaml@v1.1.6
+    uses: navikt/beregningsplattform-gha-workflows/.github/workflows/codeql-scan.yaml@74c378d5e7084080a08d28c2e021892998f290ab # ratchet:navikt/beregningsplattform-gha-workflows/.github/workflows/codeql-scan.yaml@v1.3.0
     secrets: inherit
     with:
       language: "javascript"
